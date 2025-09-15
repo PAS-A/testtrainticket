@@ -1,0 +1,8 @@
+Station Stats: [('สถานี GIMEL', 'สถานี KHET'), ('สถานี ALEPH', 'สถานี HAY'), ('สถานี GIMEL', 'สถานี TET'), ('สถานี GIMEL', 'สถานี TET')]
+Revenue: [80, 64, 96, 96]
+Change: [20, 9999999999935, 4, 1004]
+Tickets:
+สถานี GIMEL -> สถานี KHET: 20 km, 80 บาท
+สถานี ALEPH -> สถานี HAY: 16 km, 64 บาท
+สถานี GIMEL -> สถานี TET: 24 km, 96 บาท
+สถานี GIMEL -> สถานี TET: 24 km, 96 บาท
